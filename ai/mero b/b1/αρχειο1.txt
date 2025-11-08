@@ -1,0 +1,10 @@
+#Facts
+A
+G
+
+#Rules
+G^L->K
+C^K->P
+A^G->L
+A^L->C
+P->Q

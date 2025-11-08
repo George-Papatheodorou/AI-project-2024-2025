@@ -1,0 +1,6 @@
+#Facts
+Loves(Person1, Person2)
+Friend(Person2, Person1)
+
+#Rules
+Loves(Person2, x)^Friend(x, Person1)->Loves(Person1, x)
